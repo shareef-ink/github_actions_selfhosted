@@ -1,11 +1,23 @@
+#name: First-GHA-test
+#on: push
 
-name: First-GHA-test
+#jobs:
+ # my_first_job:
+  #  runs-on: self-hosted
+    
+   # steps:
+   #   - name: message
+  #      run: echo "Hi my name is shareef this self hosted job"
+
+
+name: gthub-second
 on: push
 
-jobs:
-  my_first_job:
+jobs: 
+  my_second_job:
     runs-on: self-hosted
-    
+
     steps:
       - name: message
-        run: echo "Hi my name is shareef this self hosted job"
+        run: echo "This is a self hosted runner"
+        
