@@ -1,0 +1,11 @@
+
+name: First-GHA-test
+on: push
+
+jobs:
+  my_first_job:
+    runs-on: self-hosted
+    
+    steps:
+      - name: message
+        run: echo "Hi my name is shareef this self hosted job"
